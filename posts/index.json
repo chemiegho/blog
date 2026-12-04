@@ -1,5 +1,12 @@
 [
   {
+    "slug": "오늘-밤-바라본",
+    "title": "오늘 밤 바라본",
+    "date": "2026.12.04",
+    "summary": "",
+    "file": "posts/오늘-밤-바라본.html"
+  },
+  {
     "slug": "why-local-first",
     "title": "로컬 퍼스트로 기록하기",
     "date": "2026.12.04",
