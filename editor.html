@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Editor — Archive</title><link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="editor-page">
+  <div class="shell">
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">A</span><span>Archive</span></a><nav><a href="index.html">Notes</a><a class="active" href="editor.html">Editor</a></nav></header>
+    <main class="editor-main">
+      <div class="editor-intro"><p class="eyebrow">PRIVATE WRITING DESK</p><h1>새 기록 만들기</h1><p>작성한 글은 브라우저에 자동 저장되고, Publish하면 커밋할 수 있는 독립 HTML 파일로 출력됩니다.</p></div>
+      <div class="editor-layout">
+        <section class="writing-panel">
+          <div class="field"><label for="title">제목</label><input id="title" placeholder="오늘의 기록" /></div>
+          <div class="field"><label for="summary">요약 <span>선택</span></label><input id="summary" placeholder="이 글을 한 문장으로 소개해보세요" /></div>
+          <div class="toolbar" aria-label="서식 도구"><button data-insert="**굵은 글씨**" title="굵게">B</button><button data-insert="_기울임_" title="기울임"><i>I</i></button><button data-insert="\n## 소제목\n" title="소제목">H2</button><button data-insert="\n> 인용문\n" title="인용">❞</button><button data-insert="`code`" title="코드">‹/›</button><button data-insert="\n$$ x^2 + y^2 = r^2 $$\n" title="수식">∑</button><label class="upload-button" title="이미지 삽입">▧<input id="image-input" type="file" accept="image/*" /></label><span class="toolbar-hint">Markdown 지원 · $$ 수식 $$</span></div>
+          <textarea id="body" spellcheck="false" placeholder="생각을 자유롭게 적어보세요...\n\nMarkdown을 사용할 수 있습니다.\n\n예: $$ E = mc^2 $$"></textarea>
+          <div class="writing-foot"><span id="save-state">자동 저장 준비</span><span id="word-count">0 words</span></div>
+        </section>
+        <aside class="preview-panel"><div class="preview-label"><span>LIVE PREVIEW</span><span class="live-dot">● LIVE</span></div><article id="preview" class="post-content"><p class="empty-preview">왼쪽에 글을 쓰면<br />여기에 미리보기가 표시됩니다.</p></article></aside>
+      </div>
+      <div class="publish-bar"><div><strong>발행할 준비가 되었나요?</strong><span>글과 이미지가 하나의 HTML 파일에 포함됩니다.</span></div><button id="publish" class="button dark">Publish & Download</button></div>
+      <div id="toast" class="toast" role="status"></div>
+    </main>
+    <footer><span>ARCHIVE / EDITOR</span><span>LOCAL STORAGE ENABLED</span></footer>
+  </div>
+  <script src="assets/editor.js"></script>
+</body>
+</html>
