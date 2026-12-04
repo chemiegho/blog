@@ -12,5 +12,12 @@
     "date": "2026.11.19",
     "summary": "복잡한 도구보다 지속 가능한 습관이 더 강할 때가 있다.",
     "file": "posts/small-systems.html"
+  },
+  {
+    "slug": "first-editing",
+    "title": "First editing",
+    "date": "2026.12.04",
+    "summary": "",
+    "file": "posts/first-editing.html"
   }
 ]
