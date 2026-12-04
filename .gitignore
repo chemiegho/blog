@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.swp
+
+# Editor-generated local state never belongs in the repository.
+.archive-local/
