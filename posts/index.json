@@ -14,6 +14,13 @@
     "file": "posts/small-systems.html"
   },
   {
+    "slug": "last-christmas",
+    "title": "Last Christmas",
+    "date": "2026.12.04",
+    "summary": "",
+    "file": "posts/last-christmas.html"
+  },
+  {
     "slug": "first-editing",
     "title": "First editing",
     "date": "2026.12.04",
