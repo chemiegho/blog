@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Archive — personal notes</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="site-header">
+      <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Archive</span></a>
+      <nav><a class="active" href="index.html">Notes</a><a href="editor.html">Editor</a></nav>
+    </header>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">PERSONAL KNOWLEDGE ARCHIVE</p>
+        <h1>작은 생각을<br /><em>오래 남기는 곳.</em></h1>
+        <p class="hero-copy">코드, 공부, 관찰을 천천히 기록합니다.<br />이 공간은 파일로 저장되고 GitHub에 배포됩니다.</p>
+      </section>
+      <section class="notes-head"><div><p class="eyebrow">RECENT NOTES</p><h2>최근 기록</h2></div><span class="note-count" id="note-count"></span></section>
+      <section id="notes" class="note-grid" aria-live="polite"></section>
+      <section class="editor-callout"><div><span class="callout-icon">✦</span><h2>새로운 기록을 남겨보세요.</h2><p>마크다운, 이미지, 수식을 한 곳에서 작성하고 파일로 발행할 수 있습니다.</p></div><a class="button dark" href="editor.html">에디터 열기</a></section>
+    </main>
+    <footer><span>ARCHIVE / PRIVATE BLOG</span><span>LOCAL FIRST · NO EXTERNAL API</span></footer>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
